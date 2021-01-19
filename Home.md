@@ -8,7 +8,7 @@ Team Name: ''
 
 * Marshall Haymond -- (720) 666-2548 -- Hay19006@byui.edu
 
-* Apollo -- Phone -- email
+* Apollo -- Phone -- mcampos4@byui.edu
 
 * Kai Matkin -- (704) 724-6339 -- mat20014@byui.edu
 
